@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F6F3EC;
+  --bg-surface: #FFFCF6;
+  --border-hairline: #DED8CA;
+  --ink-primary: #1C1917;
+  --ink-muted: #6B655D;
+  --accent-stamp: #B43E24;
+  --accent-mcp: #1D3557;
+  --status-verified-bg: #EBF4EE;
+  --status-verified-fg: #2D6A4F;
+  --status-review-bg: #FCF3E3;
+  --status-review-fg: #9A5B13;
+  --status-draft-bg: #EFECE6;
+  --status-draft-fg: #57534E;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-hairline: var(--border-hairline);
+  --color-ink-primary: var(--ink-primary);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent-stamp: var(--accent-stamp);
+  --color-accent-mcp: var(--accent-mcp);
+  --color-status-verified-bg: var(--status-verified-bg);
+  --color-status-verified-fg: var(--status-verified-fg);
+  --color-status-review-bg: var(--status-review-bg);
+  --color-status-review-fg: var(--status-review-fg);
+  --color-status-draft-bg: var(--status-draft-bg);
+  --color-status-draft-fg: var(--status-draft-fg);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+/* Subtle boarding-pass perforation & dossier rules */
+.dossier-rule {
+  border-color: var(--border-hairline);
+}
+
+.boarding-mono {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
