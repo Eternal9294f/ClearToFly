@@ -369,10 +369,10 @@ export default function BriefWorkspacePage() {
                 Passport &amp; Entry-Rule Note
               </label>
               <textarea
-                rows={2}
+                rows={4}
                 value={passportNote}
                 onChange={(e) => setPassportNote(e.target.value)}
-                className="mt-1 w-full rounded-md border border-hairline bg-canvas px-3 py-2 text-sm focus:border-accent-stamp focus:outline-none"
+                className="mt-1 w-full rounded-md border border-hairline bg-canvas px-3 py-2 text-sm leading-relaxed focus:border-accent-stamp focus:outline-none"
               />
             </div>
 
@@ -407,7 +407,7 @@ export default function BriefWorkspacePage() {
                 />
               ) : (
                 <textarea
-                  rows={14}
+                  rows={10}
                   value={bodyMd}
                   onChange={(e) => setBodyMd(e.target.value)}
                   className="mt-2 w-full rounded-md border border-hairline bg-canvas p-3 font-mono text-xs leading-relaxed focus:border-accent-stamp focus:outline-none"

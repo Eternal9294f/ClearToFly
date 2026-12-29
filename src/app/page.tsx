@@ -123,13 +123,13 @@ export default function DashboardPage() {
     <div className="min-h-screen bg-canvas text-ink-primary">
       {/* Top Bar */}
       <header className="border-b border-hairline bg-surface">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
-          <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-md border border-hairline bg-accent-stamp text-white">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-3.5 sm:flex-row sm:px-6">
+          <div className="flex items-center gap-3 text-center sm:text-left">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-hairline bg-accent-stamp text-white">
               <Plane className="h-4 w-4" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center justify-center gap-2 sm:justify-start">
                 <span className="text-base font-bold tracking-tight">
                   ClearToFly
                 </span>
@@ -138,7 +138,7 @@ export default function DashboardPage() {
                 </span>
               </div>
               <p className="text-xs text-ink-muted">
-                Pre-departure travel briefs &amp; layover checklists
+                Turn any flight route into a clear visa, layover, and pre-departure checklist.
               </p>
             </div>
           </div>
