@@ -138,7 +138,7 @@ export default function DashboardPage() {
                 </span>
               </div>
               <p className="text-xs text-ink-muted">
-                Pre-departure dossiers &amp; transit-buffer control
+                Pre-departure travel briefs &amp; layover checklists
               </p>
             </div>
           </div>
@@ -233,7 +233,7 @@ export default function DashboardPage() {
               <button
                 key={card.key}
                 onClick={() => setStatusFilter(card.key)}
-                className={`rounded-lg border p-3.5 text-left transition-colors ${
+                className={`cursor-pointer rounded-lg border p-3.5 text-left transition-colors ${
                   active
                     ? "border-accent-stamp bg-surface"
                     : "border-hairline bg-surface/70 hover:bg-surface"
@@ -266,7 +266,7 @@ export default function DashboardPage() {
         <section className="overflow-hidden rounded-lg border border-hairline bg-surface">
           <div className="border-b border-hairline bg-canvas/60 px-4 py-2.5">
             <span className="boarding-mono text-[11px] font-semibold text-ink-muted">
-              Active Flight Dossiers ({filteredBriefs.length})
+              Active Travel Briefs ({filteredBriefs.length})
             </span>
           </div>
 

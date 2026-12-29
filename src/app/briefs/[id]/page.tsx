@@ -231,7 +231,7 @@ export default function BriefWorkspacePage() {
             </Link>
             <div className="flex items-center gap-2">
               <span className="boarding-mono text-xs font-semibold text-ink-muted">
-                DOSSIER
+                TRAVEL BRIEF
               </span>
               {hasUnsavedChanges && (
                 <span className="boarding-mono rounded bg-status-review-bg px-2 py-0.5 text-[10px] font-semibold text-status-review-fg">
@@ -249,7 +249,7 @@ export default function BriefWorkspacePage() {
           <div className="flex items-center gap-2">
             <button
               onClick={handleCopyShare}
-              className="inline-flex items-center gap-1.5 rounded-md border border-hairline bg-canvas px-3 py-1.5 text-xs font-medium hover:bg-surface"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-hairline bg-canvas px-3 py-1.5 text-xs font-medium hover:bg-surface"
             >
               {copiedShare ? (
                 <>
@@ -266,7 +266,7 @@ export default function BriefWorkspacePage() {
             <button
               onClick={handleSave}
               disabled={saving}
-              className="inline-flex items-center gap-1.5 rounded-md bg-accent-stamp px-3.5 py-1.5 text-xs font-medium text-white hover:opacity-95 disabled:opacity-60"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-accent-stamp px-3.5 py-1.5 text-xs font-medium text-white hover:opacity-95 disabled:opacity-60"
             >
               <Save className="h-3.5 w-3.5" />
               {saving ? "Saving..." : "Save Brief"}
@@ -384,7 +384,7 @@ export default function BriefWorkspacePage() {
                 <button
                   type="button"
                   onClick={() => setPreviewMode((v) => !v)}
-                  className="inline-flex items-center gap-1 rounded-md border border-hairline bg-canvas px-2.5 py-1 text-xs font-medium hover:bg-surface"
+                  className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-hairline bg-canvas px-2.5 py-1 text-xs font-medium hover:bg-surface"
                 >
                   {previewMode ? (
                     <>
