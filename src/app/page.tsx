@@ -146,21 +146,21 @@ export default function DashboardPage() {
           <div className="flex flex-wrap items-center gap-2">
             <button
               onClick={() => setDemoOpen((v) => !v)}
-              className="inline-flex items-center gap-1.5 rounded-md border border-hairline bg-canvas px-3 py-1.5 text-xs font-medium text-ink-primary hover:bg-surface"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-hairline bg-canvas px-3 py-1.5 text-xs font-medium text-ink-primary hover:bg-surface"
             >
               <KeyRound className="h-3.5 w-3.5 text-accent-stamp" />
               Demo Access
             </button>
             <button
               onClick={() => setMcpOpen(true)}
-              className="inline-flex items-center gap-1.5 rounded-md border border-accent-mcp bg-accent-mcp px-3 py-1.5 text-xs font-medium text-white hover:opacity-95"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-accent-mcp bg-accent-mcp px-3 py-1.5 text-xs font-medium text-white hover:opacity-95"
             >
               <Terminal className="h-3.5 w-3.5" />
               Connect Claude (MCP)
             </button>
             <button
               onClick={handleQuickCreate}
-              className="inline-flex items-center gap-1.5 rounded-md bg-accent-stamp px-3 py-1.5 text-xs font-medium text-white hover:opacity-95"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-accent-stamp px-3 py-1.5 text-xs font-medium text-white hover:opacity-95"
             >
               <Plus className="h-3.5 w-3.5" />
               New Brief
